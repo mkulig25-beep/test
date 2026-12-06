@@ -1,0 +1,13 @@
+{
+  "threshold_pln": 4000,
+  "stores": [
+    {"name": "Apple Store PL", "url": "WKLEJ_LINK"},
+    {"name": "x-kom", "url": "WKLEJ_LINK"},
+    {"name": "Media Expert", "url": "WKLEJ_LINK"},
+    {"name": "RTV Euro AGD", "url": "WKLEJ_LINK"},
+    {"name": "Media Markt", "url": "WKLEJ_LINK"},
+    {"name": "Komputronik", "url": "WKLEJ_LINK"},
+    {"name": "Morele", "url": "WKLEJ_LINK"},
+    {"name": "Allegro (oferta konkretnego sprzedawcy)", "url": "WKLEJ_LINK"}
+  ]
+}
